@@ -13,7 +13,7 @@ Start with what the user needs to **observe**, **control**, or **automate**. Ide
 
 - **Console** is where a team manages its workspace, device templates, devices, and automations. A [template](https://docs.flova-cloud.xyz/en/docs/console/templates) defines what a family of devices can do. A device is one instance with its own identity and values. Ten identical sensors usually need one template and ten devices.
 - A [datastream](https://docs.flova-cloud.xyz/en/docs/console/datastreams) defines a value on the template. Firmware, widgets, rules, and API calls refer to its technical key. A display label can be translated; the key must match exactly. Check the published version before changing a key or type.
-- **Flova App** is where users [activate and set up devices](https://docs.flova-cloud.xyz/en/docs/app/devices), check status, and use controls on device cards. Configure the card on the template in **Flova Console**. A device can be used in the app without a dashboard.
+- **Flova App** is where users [activate and set up devices](https://docs.flova-cloud.xyz/en/docs/app/devices). Each device appears in the Devices list with its status and any quick controls, such as a fan’s on/off switch. This entry is called a **device card**. Its controls come from the template in Flova Console. No dashboard is required.
 - **Flova Studio** is a separate visual editor for building rich, custom interfaces. Use it when the user wants a dashboard with custom layouts, widgets, or interactions. Users access the published experience in Flova App.
 
 ## Trace one value from firmware to the app

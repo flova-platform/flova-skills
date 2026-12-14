@@ -8,6 +8,6 @@ Read the skill directly or install it with the [skills CLI](https://skills.sh/do
 npx skills add flova-platform/flova-skills --skill flova
 ```
 
-Try asking: “I have an ESP32 and want to control a fan from Flova App. How do I add a switch to its device card and test it?”
+Try asking: “I have a fan connected to an ESP32. How can I turn it on and off from my phone using Flova?”
 
 See the [Flova documentation](https://docs.flova-cloud.xyz/) for current setup instructions.
