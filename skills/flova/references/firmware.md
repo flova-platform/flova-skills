@@ -12,9 +12,9 @@ For a new board, the development path is: published template → firmware matchi
 
 ## ESP32 Bluetooth onboarding
 
-For automatic enrollment, choose a published Bluetooth template and create a device for its activation QR. Flash the Bluetooth LED example with the same firmware for every unit. Keep calling `device.run()`. The indicator defaults to GPIO 2 and can be changed with `device.begin(pin)`. Use a plain active-high LED.
+For automatic enrollment, choose a published Bluetooth template and create a device for its activation QR. Flash the Bluetooth LED example with the same firmware for every unit. Keep calling `device.run()`. `device.begin()` needs no indicator or button. Use `device.begin(ledPin, allowSetup)` for an optional indicator and custom first-claim policy.
 
-In Flova App on Android, scan the activation QR, name the device and center its blinking light in the camera. Select Wi-Fi after the app finds the matching board. Do not request an organization key, pairing code or serial credential installation. A previously enrolled unit retains its identity. Check [Bluetooth onboarding](https://docs.flova-cloud.xyz/en/docs/sdk/provisioning) for recovery guidance.
+In Flova App on Android, activate and name the device, select the nearby device, choose Wi-Fi and tap Connect. Do not request an organization key, pairing code or serial credential installation. A previously enrolled unit retains its identity. Check [Bluetooth onboarding](https://docs.flova-cloud.xyz/en/docs/sdk/provisioning) for recovery guidance.
 
 ## Follow a reading in one direction
 
