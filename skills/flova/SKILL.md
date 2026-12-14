@@ -1,9 +1,9 @@
 ---
-name: flova-getting-started
+name: flova
 description: Use when planning, building, or troubleshooting a Flova connected product, including device templates, FlovaSDK firmware, provisioning, telemetry, Flova App device cards, optional Studio dashboards, automations, and API integrations.
 ---
 
-# Getting started with Flova
+# Flova
 
 Start with what the user needs to **observe**, **control**, or **automate**. Identify the target workspace and whether they have a working device, a published template, or just a board. For an existing product, inspect the current template and device before proposing new resources. For a first ESP32 test, follow the [LED quickstart](https://docs.flova-cloud.xyz/en/docs/sdk/quickstart).
 
