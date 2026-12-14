@@ -10,6 +10,12 @@ For a new board, the development path is: published template → firmware matchi
 - Sensor plus control: the [first sketch](https://docs.flova-cloud.xyz/en/docs/sdk/first-sketch) uses simulated temperature and an LED. This separates connectivity problems from sensor wiring or calibration.
 - Existing project: identify the board, SDK version, build environment and published keys. Check the [target guide](https://docs.flova-cloud.xyz/en/docs/sdk/install) before using Arduino examples for ESP8266, Linux, or portable C++.
 
+## ESP32 Bluetooth onboarding
+
+For automatic enrollment, choose a published Bluetooth template and create a device for its activation QR. Flash the Bluetooth LED example with the same firmware for every unit. Keep calling `device.run()`. The indicator defaults to GPIO 2 and can be changed with `device.begin(pin)`. Use a plain active-high LED.
+
+In Flova App on Android, scan the activation QR, name the device and center its blinking light in the camera. Select Wi-Fi after the app finds the matching board. Do not request an organization key, pairing code or serial credential installation. A previously enrolled unit retains its identity. Check [Bluetooth onboarding](https://docs.flova-cloud.xyz/en/docs/sdk/provisioning) for recovery guidance.
+
 ## Follow a reading in one direction
 
 Suppose the template defines `room_c` as a numeric temperature. These Arduino fragments illustrate the data path inside an existing sketch; they omit initialization and error handling.
