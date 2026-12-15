@@ -17,12 +17,14 @@ Read the matching guide before answering. Follow a second guide only if the task
 | --- | --- |
 | How do I add this device to my phone? Where is the switch? | [Flova App and setup](references/app.md) |
 | I’m building a product. What do I need for one unit or a hundred? | [Console and product design](references/console.md) |
-| How does my board send readings and receive commands? | [Firmware and FlovaSDK](references/firmware.md) |
+| How do I build or flash firmware, choose BLE or SoftAP setup, enable nearby control or OTA, check memory, or handle readings and commands? | [Firmware and FlovaSDK](references/firmware.md) |
 | Why is it online but showing no data? Did the command work? | [Diagnosis by symptom](references/diagnosis.md) |
 | How can I get notified or respond to a reading? | [Rules, schedules, and alerts](references/automations.md) |
 | I want a custom screen or a chart of last week's readings. | [Studio and historical data](references/studio.md) |
 | How can another service or my own app use Flova? | [Integration choices](references/integrations.md) |
 | Can my agent inspect my workspace or help with firmware and data? | [Flova MCP](references/mcp.md) |
+
+For firmware work, read the firmware guide first. Check the SDK actually used by the build. In versions with `FlovaFeatures.h`, BLE setup, BLE control, SoftAP and OTA are separate opt-ins. Preserve existing project choices and confirm how a fresh unit will get credentials.
 
 ## Understand the product
 
